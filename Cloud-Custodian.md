@@ -20,4 +20,30 @@ pip install c7n
 
 ## Usage
 
-- Stopped here... lets go through the AWS getting started guide
+- A policy specifies:
+1. Type of resource to run policy against
+2. Filters to narrow down set of resources
+3. Actions to take on filtered resources
+- Create EC2 with `Custodian` tag
+- Create `custodian.yml`
+```yaml
+policies:
+- name: my-first-policy
+  resource: aws.ec2
+  filters:
+    - "tag:Custodian": present
+```
+- Expand to stop the instances with the `Custodian` tag
+```yaml
+policies:
+- name: my-first-policy
+  resource: aws.ec2
+  filters:
+    - "tag:Custodian": present
+  actions:
+    - stop
+```
+- Run Custodian:
+```bash
+custodian run --output-dir=. custodian.yml
+```
