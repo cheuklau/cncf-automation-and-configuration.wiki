@@ -47,3 +47,4 @@ policies:
 ```bash
 custodian run --output-dir=. custodian.yml
 ```
+- Other example policies [here](https://cloudcustodian.io/docs/aws/examples/index.html)
