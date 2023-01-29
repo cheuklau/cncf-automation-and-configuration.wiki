@@ -74,3 +74,20 @@ $ ansible atlanta -a "/sbin/reboot" -f 10
 ```
 
 ### Ansible Playbooks
+
+- Playbooks offer a repeatable, reusable configuration management and multi-machine deployment system
+- If you need to execute a task with Ansible more than once, write a playbook and put it under source control
+- [Example playbooks](https://github.com/ansible/ansible-examples)
+- To run a playbook: `ansible-playbook playbook.yml`
+- To lint a playbook: `ansible-lint playbook.yml`
+
+### Ansible Vault
+
+- Encrypts variables and files to protect passwords and keys rather than leaving them as plaintext in playbooks or roles
+- Need one or more passwords to encrypt and decrypt content
+- Use passwords with `ansible-vault` CLI tool to create and view encrypted variables, create encrypted files, re-key or de-key files
+- Place encrypted content under source control
+- Use `ansible.cfg` to specify location of password file or always prompt for the password
+- Can also store Vault passwords in a third-party tool e.g., AWS secret manager and use a script to access them
+
+
