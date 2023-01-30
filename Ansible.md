@@ -90,4 +90,8 @@ $ ansible atlanta -a "/sbin/reboot" -f 10
 - Use `ansible.cfg` to specify location of password file or always prompt for the password
 - Can also store Vault passwords in a third-party tool e.g., AWS secret manager and use a script to access them
 
+### Ansible Modules and Plugins
 
+- Ansible modules are units of code to control system resources or execute system commands
+- Ansible provides a module library that can execute directly on remote hosts or through playbooks
+- Plugins are pieces of code that extend core Ansible functionality
